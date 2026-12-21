@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+Built and tested with `nightly-2026-11-13-03dce41` (`.roc-version`). Also checked with 0.1.0, `nightly-2026-11-27-f79ae91` and `nightly-2026-12-16-0107675`.
+
+No API change. `nightly-2026-12-16-0107675` gave the warning "duplicate definition" for `array` in `Internal/Grammar.roc` (the argument `array` of `header_rule` has the name of the top-level rule `array`). The argument is now `is_array`. The package has no warning on this compiler.
+
 ## 0.2.0
 
 Built and tested with `nightly-2026-11-13-03dce41` (`.roc-version`). The release workflow makes the asset; its name is in the release notes and the README.

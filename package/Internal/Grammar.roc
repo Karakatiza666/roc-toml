@@ -84,8 +84,8 @@ table_header_rule : Parser(Bytes, Item)
 table_header_rule = header_rule("[", "]", Bool.False)
 
 header_rule : Str, Str, Bool -> Parser(Bytes, Item)
-header_rule = |open, close, array|
-	Parser.const(|start| |keys| |end| Head({ keys, array, start, end }))
+header_rule = |open, close, is_array|
+	Parser.const(|start| |keys| |end| Head({ keys, array: is_array, start, end }))
 		.keep(here)
 		.skip(word(open))
 		.skip(ws)
